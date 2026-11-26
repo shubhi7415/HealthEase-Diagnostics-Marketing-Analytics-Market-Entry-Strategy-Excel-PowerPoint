@@ -2,7 +2,7 @@
 
 A consumer-focused market research and marketing strategy project
 exploring the opportunity for an online diagnostic booking service in
-Jaipur, Rajasthan.
+Jaipur, Rajasthan.(Focusing on B2B abd B2C)
 
 ## Project Overview
 
