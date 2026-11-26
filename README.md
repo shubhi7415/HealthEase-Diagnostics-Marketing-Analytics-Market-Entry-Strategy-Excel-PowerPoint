@@ -1,0 +1,2 @@
+# HealthEase-Diagnostics-Marketing-Analytics-Market-Entry-Strategy-Excel-PowerPoint
+Conducted primary market research to analyse consumer preferences, online diagnostic booking behaviour, trust factors and price sensitivity among 46 respondents in Jaipur.    Developed a market-entry strategy using TAM-SAM-SOM, SWOT, PESTLE, STP and BCG analysis, identifying target segments, pricing opportunities and key business KPIs.
